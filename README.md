@@ -54,6 +54,9 @@ OSM wiki is accepted.
 
 ## Licence and attribution
 
+The code in this repository is [MIT](LICENSE). That does not cover the address data, which
+keeps the terms of each source:
+
 NAD is public domain (US Department of Transportation). Values derived from Census
 boundaries are public domain. The local sources carry the terms in the table above. No
 attribution tag is needed on OSM objects; record the source in the changeset instead, for
